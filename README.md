@@ -245,11 +245,7 @@ Potential improvements to make EventWallet even more powerful:
 - 📸 Event galleries and media sharing.
 - 🎟️ Digital invitations and RSVP management.
 
-## 📄 License
-
-Add your project's chosen license here. If the repository includes a `LICENSE` file, refer to that file for the applicable terms.
-
----
+⭐ If you find EventWallet interesting, consider giving the repository a star!
 
 <div align="center">
 
